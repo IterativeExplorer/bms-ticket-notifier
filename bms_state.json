@@ -96,19 +96,19 @@
       "price": "970.00",
       "status": "3"
     },
-    "PMKM|45841|20261216|LOUNGER ROWS": {
-      "venue": "PVR: Market City, Kurla (Premiere)",
-      "time": "10:30 PM",
-      "date": "20261216",
-      "cat": "LOUNGER ROWS",
-      "price": "590.00",
-      "status": "3"
-    },
     "PMKM|45841|20261216|PRIME PLUS ROWS": {
       "venue": "PVR: Market City, Kurla (Premiere)",
       "time": "10:30 PM",
       "date": "20261216",
       "cat": "PRIME PLUS ROWS",
+      "price": "590.00",
+      "status": "3"
+    },
+    "PMKM|45841|20261216|LOUNGER ROWS": {
+      "venue": "PVR: Market City, Kurla (Premiere)",
+      "time": "10:30 PM",
+      "date": "20261216",
+      "cat": "LOUNGER ROWS",
       "price": "590.00",
       "status": "3"
     },
