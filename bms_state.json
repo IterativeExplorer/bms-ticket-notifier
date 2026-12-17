@@ -1,133 +1,1989 @@
 {
   "shows": {
-    "POVI|36913|20261216|RECLINER ROWS": {
-      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
-      "time": "08:15 PM",
-      "date": "20261216",
-      "cat": "RECLINER ROWS",
-      "price": "1300.00",
-      "status": "3"
-    },
-    "POVI|36913|20261216|PICTURE PERFECT": {
-      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
-      "time": "08:15 PM",
-      "date": "20261216",
-      "cat": "PICTURE PERFECT",
-      "price": "680.00",
+    "FMMA|239589|20261218|ROYAL ROWS": {
+      "venue": "INOX: Megaplex, Inorbit Mall, Malad",
+      "time": "11:45 AM",
+      "date": "20261218",
+      "cat": "ROYAL ROWS",
+      "price": "460.00",
       "status": "2"
     },
-    "POVI|36913|20261216|PRIME PLUS ROWS": {
-      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
-      "time": "08:15 PM",
-      "date": "20261216",
+    "FMMA|239589|20261218|EXECUTIVE ROWS": {
+      "venue": "INOX: Megaplex, Inorbit Mall, Malad",
+      "time": "11:45 AM",
+      "date": "20261218",
+      "cat": "EXECUTIVE ROWS",
+      "price": "390.00",
+      "status": "3"
+    },
+    "POPE|30957|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Orion Mall, Panvel",
+      "time": "03:05 PM",
+      "date": "20261218",
       "cat": "PRIME PLUS ROWS",
-      "price": "560.00",
+      "price": "270.00",
       "status": "3"
     },
-    "POVI|36913|20261216|EXTRA LEGROOM ROWS": {
-      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
-      "time": "08:15 PM",
-      "date": "20261216",
-      "cat": "EXTRA LEGROOM ROWS",
-      "price": "540.00",
-      "status": "3"
-    },
-    "POVI|36913|20261216|PRIME ROWS": {
-      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
-      "time": "08:15 PM",
-      "date": "20261216",
+    "POPE|30957|20261218|PRIME ROWS": {
+      "venue": "PVR: Orion Mall, Panvel",
+      "time": "03:05 PM",
+      "date": "20261218",
       "cat": "PRIME ROWS",
+      "price": "240.00",
+      "status": "3"
+    },
+    "POPE|30957|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Orion Mall, Panvel",
+      "time": "03:05 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "220.00",
+      "status": "3"
+    },
+    "POPE|30959|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Orion Mall, Panvel",
+      "time": "09:55 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "280.00",
+      "status": "3"
+    },
+    "POPE|30959|20261218|PRIME ROWS": {
+      "venue": "PVR: Orion Mall, Panvel",
+      "time": "09:55 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "250.00",
+      "status": "3"
+    },
+    "POPE|30959|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Orion Mall, Panvel",
+      "time": "09:55 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "230.00",
+      "status": "3"
+    },
+    "PCMM|31514|20261218|RECLINER ROWS": {
+      "venue": "PVR: The Capital Mall, Nalasopara (E)",
+      "time": "10:30 AM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "380.00",
+      "status": "3"
+    },
+    "PCMM|31514|20261218|PRIME ROWS": {
+      "venue": "PVR: The Capital Mall, Nalasopara (E)",
+      "time": "10:30 AM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "190.00",
+      "status": "3"
+    },
+    "PCMM|31514|20261218|CLASSIC ROWS": {
+      "venue": "PVR: The Capital Mall, Nalasopara (E)",
+      "time": "10:30 AM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "170.00",
+      "status": "3"
+    },
+    "PCMM|31517|20261218|RECLINER ROWS": {
+      "venue": "PVR: The Capital Mall, Nalasopara (E)",
+      "time": "08:20 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
       "price": "520.00",
       "status": "3"
     },
-    "POVI|36913|20261216|CLASSIC ROWS": {
-      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
-      "time": "08:15 PM",
-      "date": "20261216",
+    "PCMM|31517|20261218|PRIME ROWS": {
+      "venue": "PVR: The Capital Mall, Nalasopara (E)",
+      "time": "08:20 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "260.00",
+      "status": "3"
+    },
+    "PCMM|31517|20261218|CLASSIC ROWS": {
+      "venue": "PVR: The Capital Mall, Nalasopara (E)",
+      "time": "08:20 PM",
+      "date": "20261218",
       "cat": "CLASSIC ROWS",
+      "price": "230.00",
+      "status": "3"
+    },
+    "POVI|37589|20261218|RECLINER ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "10:50 AM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "590.00",
+      "status": "3"
+    },
+    "POVI|37589|20261218|PRIME PLUS ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "10:50 AM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "320.00",
+      "status": "3"
+    },
+    "POVI|37589|20261218|PRIME ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "10:50 AM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "300.00",
+      "status": "3"
+    },
+    "POVI|37589|20261218|CLASSIC ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "10:50 AM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "280.00",
+      "status": "3"
+    },
+    "POVI|37590|20261218|RECLINER ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "02:00 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "710.00",
+      "status": "3"
+    },
+    "POVI|37590|20261218|PRIME PLUS ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "02:00 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "390.00",
+      "status": "3"
+    },
+    "POVI|37590|20261218|PRIME ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "02:00 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "370.00",
+      "status": "3"
+    },
+    "POVI|37590|20261218|CLASSIC ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "02:00 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "350.00",
+      "status": "3"
+    },
+    "POVI|37592|20261218|RECLINER ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "08:20 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "930.00",
+      "status": "3"
+    },
+    "POVI|37592|20261218|PRIME PLUS ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "08:20 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "440.00",
+      "status": "2"
+    },
+    "POVI|37592|20261218|PRIME ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "08:20 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "420.00",
+      "status": "3"
+    },
+    "POVI|37592|20261218|CLASSIC ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "08:20 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "400.00",
+      "status": "3"
+    },
+    "POVI|37593|20261218|RECLINER ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "11:30 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "880.00",
+      "status": "3"
+    },
+    "POVI|37593|20261218|PRIME PLUS ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "11:30 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "440.00",
+      "status": "3"
+    },
+    "POVI|37593|20261218|PRIME ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "11:30 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "420.00",
+      "status": "3"
+    },
+    "POVI|37593|20261218|CLASSIC ROWS": {
+      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
+      "time": "11:30 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "400.00",
+      "status": "3"
+    },
+    "IMCM|149513|20261218|PRIME PLUS ROWS": {
+      "venue": "Metro INOX Cinemas: Marine Lines",
+      "time": "10:35 AM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "210.00",
+      "status": "3"
+    },
+    "IMCM|149513|20261218|PRIME ROWS": {
+      "venue": "Metro INOX Cinemas: Marine Lines",
+      "time": "10:35 AM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "190.00",
+      "status": "3"
+    },
+    "IMCM|149513|20261218|CLASSIC ROWS": {
+      "venue": "Metro INOX Cinemas: Marine Lines",
+      "time": "10:35 AM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "170.00",
+      "status": "3"
+    },
+    "IMCM|149685|20261218|PRIME PLUS ROWS": {
+      "venue": "Metro INOX Cinemas: Marine Lines",
+      "time": "12:15 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "280.00",
+      "status": "3"
+    },
+    "IMCM|149514|20261218|PRIME PLUS ROWS": {
+      "venue": "Metro INOX Cinemas: Marine Lines",
+      "time": "01:45 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "280.00",
+      "status": "3"
+    },
+    "IMCM|149514|20261218|PRIME ROWS": {
+      "venue": "Metro INOX Cinemas: Marine Lines",
+      "time": "01:45 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "260.00",
+      "status": "3"
+    },
+    "IMCM|149514|20261218|CLASSIC ROWS": {
+      "venue": "Metro INOX Cinemas: Marine Lines",
+      "time": "01:45 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "210.00",
+      "status": "3"
+    },
+    "IMCM|149516|20261218|PRIME PLUS ROWS": {
+      "venue": "Metro INOX Cinemas: Marine Lines",
+      "time": "08:05 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "420.00",
+      "status": "3"
+    },
+    "IMCM|149516|20261218|PRIME ROWS": {
+      "venue": "Metro INOX Cinemas: Marine Lines",
+      "time": "08:05 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "400.00",
+      "status": "3"
+    },
+    "IMCM|149516|20261218|CLASSIC ROWS": {
+      "venue": "Metro INOX Cinemas: Marine Lines",
+      "time": "08:05 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "360.00",
+      "status": "3"
+    },
+    "IMCM|149517|20261218|PRIME PLUS ROWS": {
+      "venue": "Metro INOX Cinemas: Marine Lines",
+      "time": "11:15 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "420.00",
+      "status": "3"
+    },
+    "IMCM|149517|20261218|PRIME ROWS": {
+      "venue": "Metro INOX Cinemas: Marine Lines",
+      "time": "11:15 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "400.00",
+      "status": "3"
+    },
+    "IMCM|149517|20261218|CLASSIC ROWS": {
+      "venue": "Metro INOX Cinemas: Marine Lines",
+      "time": "11:15 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "360.00",
+      "status": "3"
+    },
+    "PVAE|23011|20261218|RECLIINER ROWS": {
+      "venue": "PVR: Sangam Andheri (Audi 3-All New 3D Projection)",
+      "time": "12:10 PM",
+      "date": "20261218",
+      "cat": "RECLIINER ROWS",
+      "price": "400.00",
+      "status": "2"
+    },
+    "PVAE|23011|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Sangam Andheri (Audi 3-All New 3D Projection)",
+      "time": "12:10 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "230.00",
+      "status": "3"
+    },
+    "PVAE|23011|20261218|PRIME ROWS": {
+      "venue": "PVR: Sangam Andheri (Audi 3-All New 3D Projection)",
+      "time": "12:10 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "210.00",
+      "status": "3"
+    },
+    "PVAE|23011|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Sangam Andheri (Audi 3-All New 3D Projection)",
+      "time": "12:10 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "210.00",
+      "status": "3"
+    },
+    "PVAE|23013|20261218|RECLIINER ROWS": {
+      "venue": "PVR: Sangam Andheri (Audi 3-All New 3D Projection)",
+      "time": "07:00 PM",
+      "date": "20261218",
+      "cat": "RECLIINER ROWS",
+      "price": "600.00",
+      "status": "3"
+    },
+    "PVAE|23013|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Sangam Andheri (Audi 3-All New 3D Projection)",
+      "time": "07:00 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "300.00",
+      "status": "3"
+    },
+    "PVAE|23013|20261218|PRIME ROWS": {
+      "venue": "PVR: Sangam Andheri (Audi 3-All New 3D Projection)",
+      "time": "07:00 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "280.00",
+      "status": "3"
+    },
+    "PVAE|23013|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Sangam Andheri (Audi 3-All New 3D Projection)",
+      "time": "07:00 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "240.00",
+      "status": "3"
+    },
+    "PVAE|23014|20261218|RECLIINER ROWS": {
+      "venue": "PVR: Sangam Andheri (Audi 3-All New 3D Projection)",
+      "time": "10:25 PM",
+      "date": "20261218",
+      "cat": "RECLIINER ROWS",
+      "price": "700.00",
+      "status": "3"
+    },
+    "PVAE|23014|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Sangam Andheri (Audi 3-All New 3D Projection)",
+      "time": "10:25 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "350.00",
+      "status": "3"
+    },
+    "PVAE|23014|20261218|PRIME ROWS": {
+      "venue": "PVR: Sangam Andheri (Audi 3-All New 3D Projection)",
+      "time": "10:25 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "330.00",
+      "status": "3"
+    },
+    "PVAE|23014|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Sangam Andheri (Audi 3-All New 3D Projection)",
+      "time": "10:25 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "280.00",
+      "status": "3"
+    },
+    "PMKM|47014|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR: Market City, Kurla (Premiere)",
+      "time": "09:00 AM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "290.00",
+      "status": "3"
+    },
+    "PMKM|47014|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Market City, Kurla (Premiere)",
+      "time": "09:00 AM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "260.00",
+      "status": "3"
+    },
+    "PMKM|47014|20261218|PRIME ROWS": {
+      "venue": "PVR: Market City, Kurla (Premiere)",
+      "time": "09:00 AM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "240.00",
+      "status": "3"
+    },
+    "PMKM|47014|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Market City, Kurla (Premiere)",
+      "time": "09:00 AM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "220.00",
+      "status": "3"
+    },
+    "PMKM|47010|20261218|ROYAL ROWS": {
+      "venue": "PVR: Market City, Kurla (Premiere)",
+      "time": "11:25 AM",
+      "date": "20261218",
+      "cat": "ROYAL ROWS",
+      "price": "570.00",
+      "status": "3"
+    },
+    "PMKM|47010|20261218|EXECUTIVE ROWS": {
+      "venue": "PVR: Market City, Kurla (Premiere)",
+      "time": "11:25 AM",
+      "date": "20261218",
+      "cat": "EXECUTIVE ROWS",
+      "price": "540.00",
+      "status": "3"
+    },
+    "PMKM|47016|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR: Market City, Kurla (Premiere)",
+      "time": "03:40 PM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
       "price": "510.00",
       "status": "3"
     },
-    "POVI|36913|20261216|LOUNGER ROWS": {
-      "venue": "HDFC Millennia PVR ICON: Oberoi Mall, Goregaon (E)",
-      "time": "08:15 PM",
-      "date": "20261216",
-      "cat": "LOUNGER ROWS",
+    "PMKM|47016|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Market City, Kurla (Premiere)",
+      "time": "03:40 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "480.00",
+      "status": "3"
+    },
+    "PMKM|47016|20261218|PRIME ROWS": {
+      "venue": "PVR: Market City, Kurla (Premiere)",
+      "time": "03:40 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "460.00",
+      "status": "3"
+    },
+    "PMKM|47016|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Market City, Kurla (Premiere)",
+      "time": "03:40 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "440.00",
+      "status": "3"
+    },
+    "PMKM|47018|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR: Market City, Kurla (Premiere)",
+      "time": "10:30 PM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "510.00",
+      "status": "3"
+    },
+    "PMKM|47018|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Market City, Kurla (Premiere)",
+      "time": "10:30 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "480.00",
+      "status": "3"
+    },
+    "PMKM|47018|20261218|PRIME ROWS": {
+      "venue": "PVR: Market City, Kurla (Premiere)",
+      "time": "10:30 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "460.00",
+      "status": "3"
+    },
+    "PMKM|47018|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Market City, Kurla (Premiere)",
+      "time": "10:30 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "440.00",
+      "status": "3"
+    },
+    "FMKY|126800|20261218|GOLD": {
+      "venue": "INOX:Metro Mall Junction,Kalyan(Newly Renovated)",
+      "time": "01:10 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "420.00",
+      "status": "3"
+    },
+    "FMKY|126802|20261218|GOLD": {
+      "venue": "INOX:Metro Mall Junction,Kalyan(Newly Renovated)",
+      "time": "08:00 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "470.00",
+      "status": "3"
+    },
+    "FMKY|126803|20261218|GOLD": {
+      "venue": "INOX:Metro Mall Junction,Kalyan(Newly Renovated)",
+      "time": "11:25 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "470.00",
+      "status": "3"
+    },
+    "MCRM|28540|20261218|SILVER": {
+      "venue": "Miraj Cinemas: R Mall, Mulund",
+      "time": "03:15 PM",
+      "date": "20261218",
+      "cat": "SILVER",
+      "price": "240.00",
+      "status": "3"
+    },
+    "MCRM|28540|20261218|GOLD": {
+      "venue": "Miraj Cinemas: R Mall, Mulund",
+      "time": "03:15 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "260.00",
+      "status": "3"
+    },
+    "MCRM|28540|20261218|PLATINUM RECLINER": {
+      "venue": "Miraj Cinemas: R Mall, Mulund",
+      "time": "03:15 PM",
+      "date": "20261218",
+      "cat": "PLATINUM RECLINER",
       "price": "500.00",
       "status": "3"
     },
-    "PMKM|45840|20261216|RECLINER ROWS": {
-      "venue": "PVR: Market City, Kurla (Premiere)",
-      "time": "07:10 PM",
-      "date": "20261216",
+    "PLXP|37305|20261218|RECLINER ROWS": {
+      "venue": "PVR: Lodha Xperia, Palava",
+      "time": "10:00 AM",
+      "date": "20261218",
       "cat": "RECLINER ROWS",
-      "price": "1070.00",
+      "price": "270.00",
+      "status": "3"
+    },
+    "PLXP|37305|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Lodha Xperia, Palava",
+      "time": "10:00 AM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "180.00",
+      "status": "3"
+    },
+    "PLXP|37305|20261218|PRIME ROWS": {
+      "venue": "PVR: Lodha Xperia, Palava",
+      "time": "10:00 AM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "180.00",
+      "status": "3"
+    },
+    "PLXP|37306|20261218|RECLINER ROWS": {
+      "venue": "PVR: Lodha Xperia, Palava",
+      "time": "01:00 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "320.00",
+      "status": "3"
+    },
+    "PLXP|37306|20261218|PRIME ROWS": {
+      "venue": "PVR: Lodha Xperia, Palava",
+      "time": "01:00 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "210.00",
+      "status": "3"
+    },
+    "PLXP|37306|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Lodha Xperia, Palava",
+      "time": "01:00 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "180.00",
+      "status": "3"
+    },
+    "PLXP|37308|20261218|RECLINER ROWS": {
+      "venue": "PVR: Lodha Xperia, Palava",
+      "time": "07:20 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "420.00",
+      "status": "3"
+    },
+    "PLXP|37308|20261218|PRIME ROWS": {
+      "venue": "PVR: Lodha Xperia, Palava",
+      "time": "07:20 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "280.00",
+      "status": "3"
+    },
+    "PLXP|37308|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Lodha Xperia, Palava",
+      "time": "07:20 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "230.00",
+      "status": "3"
+    },
+    "PLXP|37309|20261218|RECLINER ROWS": {
+      "venue": "PVR: Lodha Xperia, Palava",
+      "time": "10:30 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "450.00",
+      "status": "3"
+    },
+    "PLXP|37309|20261218|PRIME ROWS": {
+      "venue": "PVR: Lodha Xperia, Palava",
+      "time": "10:30 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "300.00",
+      "status": "3"
+    },
+    "PLXP|37309|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Lodha Xperia, Palava",
+      "time": "10:30 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "250.00",
+      "status": "3"
+    },
+    "INKO|103543|20261218|RECLINER ROWS": {
+      "venue": "INOX: Korum Mall, Eastern Express Highway, Thane",
+      "time": "12:00 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "420.00",
+      "status": "3"
+    },
+    "INKO|103543|20261218|PICTURE PERFECT": {
+      "venue": "INOX: Korum Mall, Eastern Express Highway, Thane",
+      "time": "12:00 PM",
+      "date": "20261218",
+      "cat": "PICTURE PERFECT",
+      "price": "280.00",
+      "status": "3"
+    },
+    "INKO|103543|20261218|PRIME PLUS ROWS": {
+      "venue": "INOX: Korum Mall, Eastern Express Highway, Thane",
+      "time": "12:00 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "260.00",
+      "status": "3"
+    },
+    "INKO|103543|20261218|PRIME ROWS": {
+      "venue": "INOX: Korum Mall, Eastern Express Highway, Thane",
+      "time": "12:00 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "250.00",
+      "status": "3"
+    },
+    "INKO|103543|20261218|CLASSIC ROWS": {
+      "venue": "INOX: Korum Mall, Eastern Express Highway, Thane",
+      "time": "12:00 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "230.00",
+      "status": "3"
+    },
+    "INKO|103544|20261218|RECLINER ROWS": {
+      "venue": "INOX: Korum Mall, Eastern Express Highway, Thane",
+      "time": "03:25 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "480.00",
+      "status": "3"
+    },
+    "INKO|103544|20261218|PICTURE PERFECT": {
+      "venue": "INOX: Korum Mall, Eastern Express Highway, Thane",
+      "time": "03:25 PM",
+      "date": "20261218",
+      "cat": "PICTURE PERFECT",
+      "price": "310.00",
+      "status": "3"
+    },
+    "INKO|103544|20261218|PRIME PLUS ROWS": {
+      "venue": "INOX: Korum Mall, Eastern Express Highway, Thane",
+      "time": "03:25 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "290.00",
+      "status": "3"
+    },
+    "INKO|103544|20261218|PRIME ROWS": {
+      "venue": "INOX: Korum Mall, Eastern Express Highway, Thane",
+      "time": "03:25 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "280.00",
+      "status": "3"
+    },
+    "INKO|103544|20261218|CLASSIC ROWS": {
+      "venue": "INOX: Korum Mall, Eastern Express Highway, Thane",
+      "time": "03:25 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "250.00",
+      "status": "3"
+    },
+    "FMDA|104510|20261218|RECLINER ROWS": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "12:10 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "460.00",
+      "status": "3"
+    },
+    "FMDA|104510|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "12:10 PM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "260.00",
+      "status": "3"
+    },
+    "FMDA|104510|20261218|PICTURE PERFECT": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "12:10 PM",
+      "date": "20261218",
+      "cat": "PICTURE PERFECT",
+      "price": "250.00",
+      "status": "3"
+    },
+    "FMDA|104510|20261218|PRIME ROWS": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "12:10 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "230.00",
+      "status": "3"
+    },
+    "FMDA|104510|20261218|PRIME PLUS ROWS": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "12:10 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "230.00",
+      "status": "3"
+    },
+    "FMDA|104510|20261218|CLASSIC ROWS": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "12:10 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "210.00",
+      "status": "3"
+    },
+    "FMDA|104511|20261218|RECLINER ROWS": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "03:35 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "500.00",
+      "status": "3"
+    },
+    "FMDA|104511|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "03:35 PM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "280.00",
+      "status": "3"
+    },
+    "FMDA|104511|20261218|PICTURE PERFECT": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "03:35 PM",
+      "date": "20261218",
+      "cat": "PICTURE PERFECT",
+      "price": "270.00",
+      "status": "3"
+    },
+    "FMDA|104511|20261218|PRIME PLUS ROWS": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "03:35 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "250.00",
+      "status": "3"
+    },
+    "FMDA|104511|20261218|PRIME ROWS": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "03:35 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "250.00",
+      "status": "3"
+    },
+    "FMDA|104511|20261218|CLASSIC ROWS": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "03:35 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "230.00",
+      "status": "3"
+    },
+    "FMDA|104513|20261218|RECLINER ROWS": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "10:25 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "500.00",
+      "status": "3"
+    },
+    "FMDA|104513|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "10:25 PM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "280.00",
+      "status": "3"
+    },
+    "FMDA|104513|20261218|PICTURE PERFECT": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "10:25 PM",
+      "date": "20261218",
+      "cat": "PICTURE PERFECT",
+      "price": "270.00",
+      "status": "3"
+    },
+    "FMDA|104513|20261218|PRIME ROWS": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "10:25 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "250.00",
+      "status": "3"
+    },
+    "FMDA|104513|20261218|PRIME PLUS ROWS": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "10:25 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "250.00",
+      "status": "3"
+    },
+    "FMDA|104513|20261218|CLASSIC ROWS": {
+      "venue": "INOX: Thakur Mall, Dahisar",
+      "time": "10:25 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "230.00",
+      "status": "3"
+    },
+    "POLM|26225|20261218|RECLINER ROWS": {
+      "venue": "PVR: Odeon Mall, Ghatkopar",
+      "time": "12:40 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "330.00",
+      "status": "3"
+    },
+    "POLM|26225|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Odeon Mall, Ghatkopar",
+      "time": "12:40 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "210.00",
+      "status": "3"
+    },
+    "POLM|26225|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR: Odeon Mall, Ghatkopar",
+      "time": "12:40 PM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "210.00",
+      "status": "3"
+    },
+    "POLM|26225|20261218|PRIME ROWS": {
+      "venue": "PVR: Odeon Mall, Ghatkopar",
+      "time": "12:40 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "190.00",
+      "status": "3"
+    },
+    "POLM|26225|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Odeon Mall, Ghatkopar",
+      "time": "12:40 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "190.00",
+      "status": "3"
+    },
+    "POLM|26228|20261218|RECLINER ROWS": {
+      "venue": "PVR: Odeon Mall, Ghatkopar",
+      "time": "10:55 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "370.00",
+      "status": "3"
+    },
+    "POLM|26228|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR: Odeon Mall, Ghatkopar",
+      "time": "10:55 PM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "250.00",
+      "status": "3"
+    },
+    "POLM|26228|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Odeon Mall, Ghatkopar",
+      "time": "10:55 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "250.00",
+      "status": "3"
+    },
+    "POLM|26228|20261218|PRIME ROWS": {
+      "venue": "PVR: Odeon Mall, Ghatkopar",
+      "time": "10:55 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "230.00",
+      "status": "3"
+    },
+    "POLM|26228|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Odeon Mall, Ghatkopar",
+      "time": "10:55 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "230.00",
+      "status": "3"
+    },
+    "IPBG|62655|20261218|ROYAL RECLINER ROWS": {
+      "venue": "INOX: Palm Beach Galleria Mall, Navi Mumbai",
+      "time": "01:40 PM",
+      "date": "20261218",
+      "cat": "ROYAL RECLINER ROWS",
+      "price": "440.00",
       "status": "2"
     },
-    "PMKM|45840|20261216|LOUNGER ROWS": {
-      "venue": "PVR: Market City, Kurla (Premiere)",
-      "time": "07:10 PM",
-      "date": "20261216",
-      "cat": "LOUNGER ROWS",
-      "price": "590.00",
+    "IPBG|62657|20261218|ROYAL RECLINER ROWS": {
+      "venue": "INOX: Palm Beach Galleria Mall, Navi Mumbai",
+      "time": "08:15 PM",
+      "date": "20261218",
+      "cat": "ROYAL RECLINER ROWS",
+      "price": "490.00",
       "status": "3"
     },
-    "PMKM|45840|20261216|PRIME PLUS ROWS": {
-      "venue": "PVR: Market City, Kurla (Premiere)",
-      "time": "07:10 PM",
-      "date": "20261216",
+    "PDDV|32822|20261218|PICTURE PERFECT": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "10:35 AM",
+      "date": "20261218",
+      "cat": "PICTURE PERFECT",
+      "price": "230.00",
+      "status": "3"
+    },
+    "PDDV|32822|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "10:35 AM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "220.00",
+      "status": "3"
+    },
+    "PDDV|32822|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "10:35 AM",
+      "date": "20261218",
       "cat": "PRIME PLUS ROWS",
-      "price": "590.00",
+      "price": "210.00",
       "status": "3"
     },
-    "PMKM|45840|20261216|PRIME ROWS": {
-      "venue": "PVR: Market City, Kurla (Premiere)",
-      "time": "07:10 PM",
-      "date": "20261216",
+    "PDDV|32822|20261218|PRIME ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "10:35 AM",
+      "date": "20261218",
       "cat": "PRIME ROWS",
-      "price": "560.00",
+      "price": "190.00",
       "status": "3"
     },
-    "PMKM|45841|20261216|RECLINER ROWS": {
-      "venue": "PVR: Market City, Kurla (Premiere)",
+    "PDDV|32822|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "10:35 AM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "170.00",
+      "status": "3"
+    },
+    "PDDV|32823|20261218|PICTURE PERFECT": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "01:45 PM",
+      "date": "20261218",
+      "cat": "PICTURE PERFECT",
+      "price": "300.00",
+      "status": "3"
+    },
+    "PDDV|32823|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "01:45 PM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "290.00",
+      "status": "3"
+    },
+    "PDDV|32823|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "01:45 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "280.00",
+      "status": "3"
+    },
+    "PDDV|32823|20261218|PRIME ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "01:45 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "260.00",
+      "status": "3"
+    },
+    "PDDV|32823|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "01:45 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "240.00",
+      "status": "3"
+    },
+    "PDDV|32825|20261218|PICTURE PERFECT": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "08:05 PM",
+      "date": "20261218",
+      "cat": "PICTURE PERFECT",
+      "price": "420.00",
+      "status": "3"
+    },
+    "PDDV|32825|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "08:05 PM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "380.00",
+      "status": "3"
+    },
+    "PDDV|32825|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "08:05 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "370.00",
+      "status": "3"
+    },
+    "PDDV|32825|20261218|PRIME ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "08:05 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "350.00",
+      "status": "3"
+    },
+    "PDDV|32825|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "08:05 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "330.00",
+      "status": "3"
+    },
+    "PDDV|32826|20261218|PICTURE PERFECT": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "11:15 PM",
+      "date": "20261218",
+      "cat": "PICTURE PERFECT",
+      "price": "460.00",
+      "status": "3"
+    },
+    "PDDV|32826|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "11:15 PM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "420.00",
+      "status": "3"
+    },
+    "PDDV|32826|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "11:15 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "410.00",
+      "status": "3"
+    },
+    "PDDV|32826|20261218|PRIME ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "11:15 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "390.00",
+      "status": "3"
+    },
+    "PDDV|32826|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Dynamix, Juhu",
+      "time": "11:15 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "370.00",
+      "status": "3"
+    },
+    "FMRL|104212|20261218|PRIME PLUS ROWS": {
+      "venue": "INOX: Raghuleela Mall, Kandivali (W)",
+      "time": "01:15 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "270.00",
+      "status": "3"
+    },
+    "FMRL|104212|20261218|PRIME ROWS": {
+      "venue": "INOX: Raghuleela Mall, Kandivali (W)",
+      "time": "01:15 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "250.00",
+      "status": "3"
+    },
+    "FMRL|104212|20261218|CLASSIC ROWS": {
+      "venue": "INOX: Raghuleela Mall, Kandivali (W)",
+      "time": "01:15 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "230.00",
+      "status": "3"
+    },
+    "FMRL|104215|20261218|PRIME PLUS ROWS": {
+      "venue": "INOX: Raghuleela Mall, Kandivali (W)",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "320.00",
+      "status": "3"
+    },
+    "FMRL|104215|20261218|PRIME ROWS": {
+      "venue": "INOX: Raghuleela Mall, Kandivali (W)",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "300.00",
+      "status": "3"
+    },
+    "FMRL|104215|20261218|CLASSIC ROWS": {
+      "venue": "INOX: Raghuleela Mall, Kandivali (W)",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "280.00",
+      "status": "3"
+    },
+    "PVMI|30967|20261218|PRIME ROWS": {
+      "venue": "PVR: Infiniti, Malad Mumbai",
+      "time": "09:00 AM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "170.00",
+      "status": "3"
+    },
+    "PVMI|30967|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Infiniti, Malad Mumbai",
+      "time": "09:00 AM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "150.00",
+      "status": "3"
+    },
+    "PVMI|30969|20261218|PRIME ROWS": {
+      "venue": "PVR: Infiniti, Malad Mumbai",
+      "time": "03:40 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "330.00",
+      "status": "3"
+    },
+    "PVMI|30969|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Infiniti, Malad Mumbai",
+      "time": "03:40 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "310.00",
+      "status": "3"
+    },
+    "PVMI|30971|20261218|PRIME ROWS": {
+      "venue": "PVR: Infiniti, Malad Mumbai",
       "time": "10:30 PM",
-      "date": "20261216",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "330.00",
+      "status": "3"
+    },
+    "PVMI|30971|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Infiniti, Malad Mumbai",
+      "time": "10:30 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "310.00",
+      "status": "3"
+    },
+    "PRCW|36785|20261218|RECLINER ROWS": {
+      "venue": "PVR ICON: Infiniti Andheri (W)",
+      "time": "10:15 AM",
+      "date": "20261218",
       "cat": "RECLINER ROWS",
+      "price": "460.00",
+      "status": "2"
+    },
+    "PRCW|36785|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR ICON: Infiniti Andheri (W)",
+      "time": "10:15 AM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "250.00",
+      "status": "3"
+    },
+    "PRCW|36785|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR ICON: Infiniti Andheri (W)",
+      "time": "10:15 AM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "220.00",
+      "status": "3"
+    },
+    "PRCW|36785|20261218|PRIME ROWS": {
+      "venue": "PVR ICON: Infiniti Andheri (W)",
+      "time": "10:15 AM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "200.00",
+      "status": "3"
+    },
+    "PRCW|36785|20261218|CLASSIC ROWS": {
+      "venue": "PVR ICON: Infiniti Andheri (W)",
+      "time": "10:15 AM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "180.00",
+      "status": "3"
+    },
+    "PRCW|36793|20261218|LUXE SUPERIOR": {
+      "venue": "PVR ICON: Infiniti Andheri (W)",
+      "time": "08:20 PM",
+      "date": "20261218",
+      "cat": "LUXE SUPERIOR",
+      "price": "1160.00",
+      "status": "2"
+    },
+    "PRCW|36793|20261218|LUXE": {
+      "venue": "PVR ICON: Infiniti Andheri (W)",
+      "time": "08:20 PM",
+      "date": "20261218",
+      "cat": "LUXE",
+      "price": "930.00",
+      "status": "3"
+    },
+    "PRCW|36789|20261218|RECLINER ROWS": {
+      "venue": "PVR ICON: Infiniti Andheri (W)",
+      "time": "11:45 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "730.00",
+      "status": "1"
+    },
+    "PRCW|36789|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR ICON: Infiniti Andheri (W)",
+      "time": "11:45 PM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "440.00",
+      "status": "3"
+    },
+    "PRCW|36789|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR ICON: Infiniti Andheri (W)",
+      "time": "11:45 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "410.00",
+      "status": "3"
+    },
+    "PRCW|36789|20261218|PRIME ROWS": {
+      "venue": "PVR ICON: Infiniti Andheri (W)",
+      "time": "11:45 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "390.00",
+      "status": "3"
+    },
+    "PRCW|36789|20261218|CLASSIC ROWS": {
+      "venue": "PVR ICON: Infiniti Andheri (W)",
+      "time": "11:45 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "370.00",
+      "status": "3"
+    },
+    "PITI|34300|20261218|RECLINER ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "09:45 AM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "460.00",
+      "status": "3"
+    },
+    "PITI|34300|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "09:45 AM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "210.00",
+      "status": "3"
+    },
+    "PITI|34300|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "09:45 AM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "200.00",
+      "status": "3"
+    },
+    "PITI|34300|20261218|PRIME ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "09:45 AM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "180.00",
+      "status": "3"
+    },
+    "PITI|34300|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "09:45 AM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "160.00",
+      "status": "3"
+    },
+    "PITI|34301|20261218|RECLINER ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "01:00 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "530.00",
+      "status": "3"
+    },
+    "PITI|34301|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "01:00 PM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "270.00",
+      "status": "3"
+    },
+    "PITI|34301|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "01:00 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "260.00",
+      "status": "3"
+    },
+    "PITI|34301|20261218|PRIME ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "01:00 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "240.00",
+      "status": "3"
+    },
+    "PITI|34301|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "01:00 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "220.00",
+      "status": "3"
+    },
+    "PITI|34303|20261218|RECLINER ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "07:20 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "700.00",
+      "status": "2"
+    },
+    "PITI|34303|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "07:20 PM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "360.00",
+      "status": "3"
+    },
+    "PITI|34303|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "07:20 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "350.00",
+      "status": "3"
+    },
+    "PITI|34303|20261218|PRIME ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "07:20 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "330.00",
+      "status": "3"
+    },
+    "PITI|34303|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "07:20 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "310.00",
+      "status": "3"
+    },
+    "PITI|34304|20261218|RECLINER ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "10:30 PM",
+      "date": "20261218",
+      "cat": "RECLINER ROWS",
+      "price": "700.00",
+      "status": "3"
+    },
+    "PITI|34304|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "10:30 PM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "400.00",
+      "status": "3"
+    },
+    "PITI|34304|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "10:30 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "390.00",
+      "status": "3"
+    },
+    "PITI|34304|20261218|PRIME ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "10:30 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "370.00",
+      "status": "3"
+    },
+    "PITI|34304|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Citi Mall, Andheri (W)",
+      "time": "10:30 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "350.00",
+      "status": "3"
+    },
+    "PVWJ|34049|20261218|RECLINERS PRIME": {
+      "venue": "Maison PVR: Jio World Drive, Mumbai",
+      "time": "09:40 AM",
+      "date": "20261218",
+      "cat": "RECLINERS PRIME",
+      "price": "450.00",
+      "status": "3"
+    },
+    "PVWJ|34049|20261218|RECLINER": {
+      "venue": "Maison PVR: Jio World Drive, Mumbai",
+      "time": "09:40 AM",
+      "date": "20261218",
+      "cat": "RECLINER",
+      "price": "400.00",
+      "status": "3"
+    },
+    "PVWJ|34056|20261218|RECLINER": {
+      "venue": "Maison PVR: Jio World Drive, Mumbai",
+      "time": "01:15 PM",
+      "date": "20261218",
+      "cat": "RECLINER",
+      "price": "1000.00",
+      "status": "3"
+    },
+    "PVWJ|34056|20261218|PICTURE PERFECT": {
+      "venue": "Maison PVR: Jio World Drive, Mumbai",
+      "time": "01:15 PM",
+      "date": "20261218",
+      "cat": "PICTURE PERFECT",
       "price": "970.00",
       "status": "3"
     },
-    "PMKM|45841|20261216|PRIME PLUS ROWS": {
-      "venue": "PVR: Market City, Kurla (Premiere)",
-      "time": "10:30 PM",
-      "date": "20261216",
-      "cat": "PRIME PLUS ROWS",
-      "price": "590.00",
+    "PVWJ|34056|20261218|PRIME PLUS": {
+      "venue": "Maison PVR: Jio World Drive, Mumbai",
+      "time": "01:15 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS",
+      "price": "500.00",
       "status": "3"
     },
-    "PMKM|45841|20261216|LOUNGER ROWS": {
-      "venue": "PVR: Market City, Kurla (Premiere)",
-      "time": "10:30 PM",
-      "date": "20261216",
-      "cat": "LOUNGER ROWS",
-      "price": "590.00",
+    "PVWJ|34056|20261218|PRIME": {
+      "venue": "Maison PVR: Jio World Drive, Mumbai",
+      "time": "01:15 PM",
+      "date": "20261218",
+      "cat": "PRIME",
+      "price": "470.00",
       "status": "3"
     },
-    "PMKM|45841|20261216|PRIME ROWS": {
-      "venue": "PVR: Market City, Kurla (Premiere)",
-      "time": "10:30 PM",
-      "date": "20261216",
-      "cat": "PRIME ROWS",
+    "PVWJ|34058|20261218|RECLINER": {
+      "venue": "Maison PVR: Jio World Drive, Mumbai",
+      "time": "08:05 PM",
+      "date": "20261218",
+      "cat": "RECLINER",
+      "price": "1000.00",
+      "status": "2"
+    },
+    "PVWJ|34058|20261218|PICTURE PERFECT": {
+      "venue": "Maison PVR: Jio World Drive, Mumbai",
+      "time": "08:05 PM",
+      "date": "20261218",
+      "cat": "PICTURE PERFECT",
+      "price": "970.00",
+      "status": "3"
+    },
+    "PVWJ|34058|20261218|PRIME PLUS": {
+      "venue": "Maison PVR: Jio World Drive, Mumbai",
+      "time": "08:05 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS",
+      "price": "500.00",
+      "status": "2"
+    },
+    "PVWJ|34058|20261218|PRIME": {
+      "venue": "Maison PVR: Jio World Drive, Mumbai",
+      "time": "08:05 PM",
+      "date": "20261218",
+      "cat": "PRIME",
+      "price": "470.00",
+      "status": "3"
+    },
+    "PVWJ|34053|20261218|RECLINERS PRIME": {
+      "venue": "Maison PVR: Jio World Drive, Mumbai",
+      "time": "11:00 PM",
+      "date": "20261218",
+      "cat": "RECLINERS PRIME",
+      "price": "1250.00",
+      "status": "2"
+    },
+    "PVWJ|34053|20261218|RECLINER": {
+      "venue": "Maison PVR: Jio World Drive, Mumbai",
+      "time": "11:00 PM",
+      "date": "20261218",
+      "cat": "RECLINER",
+      "price": "1100.00",
+      "status": "3"
+    },
+    "IMJW|37374|20261218|PICTURE PERFECT": {
+      "venue": "Maison INOX: Jio World Plaza, BKC",
+      "time": "09:00 AM",
+      "date": "20261218",
+      "cat": "PICTURE PERFECT",
+      "price": "640.00",
+      "status": "3"
+    },
+    "IMJW|37374|20261218|PRIME PLUS": {
+      "venue": "Maison INOX: Jio World Plaza, BKC",
+      "time": "09:00 AM",
+      "date": "20261218",
+      "cat": "PRIME PLUS",
       "price": "560.00",
+      "status": "3"
+    },
+    "IMJW|37374|20261218|PRIME": {
+      "venue": "Maison INOX: Jio World Plaza, BKC",
+      "time": "09:00 AM",
+      "date": "20261218",
+      "cat": "PRIME",
+      "price": "480.00",
+      "status": "3"
+    },
+    "MCAA|54907|20261218|GOLD": {
+      "venue": "Miraj Cinemas: Ashok Anil Multiplex, Ulhasnagar",
+      "time": "02:30 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "240.00",
+      "status": "3"
+    },
+    "INNP|126219|20261218|PICTURE PERFECT": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "09:05 AM",
+      "date": "20261218",
+      "cat": "PICTURE PERFECT",
+      "price": "270.00",
+      "status": "3"
+    },
+    "INNP|126219|20261218|PRIME PLUS ROWS": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "09:05 AM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "230.00",
+      "status": "3"
+    },
+    "INNP|126219|20261218|PRIME ROWS": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "09:05 AM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "200.00",
+      "status": "3"
+    },
+    "INNP|126219|20261218|CLASSIC ROWS": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "09:05 AM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "180.00",
+      "status": "3"
+    },
+    "INNP|126214|20261218|ROYAL RECLINER ROWS": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "01:00 PM",
+      "date": "20261218",
+      "cat": "ROYAL RECLINER ROWS",
+      "price": "730.00",
+      "status": "3"
+    },
+    "INNP|126214|20261218|EXECUTIVE RECLI ROWS": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "01:00 PM",
+      "date": "20261218",
+      "cat": "EXECUTIVE RECLI ROWS",
+      "price": "680.00",
+      "status": "3"
+    },
+    "INNP|126221|20261218|PICTURE PERFECT": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "03:40 PM",
+      "date": "20261218",
+      "cat": "PICTURE PERFECT",
+      "price": "440.00",
+      "status": "3"
+    },
+    "INNP|126221|20261218|PRIME PLUS ROWS": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "03:40 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "420.00",
+      "status": "3"
+    },
+    "INNP|126221|20261218|PRIME ROWS": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "03:40 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "390.00",
+      "status": "3"
+    },
+    "INNP|126221|20261218|CLASSIC ROWS": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "03:40 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "370.00",
+      "status": "3"
+    },
+    "INNP|126216|20261218|ROYAL RECLINER ROWS": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "07:35 PM",
+      "date": "20261218",
+      "cat": "ROYAL RECLINER ROWS",
+      "price": "1200.00",
+      "status": "3"
+    },
+    "INNP|126216|20261218|EXECUTIVE RECLI ROWS": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "07:35 PM",
+      "date": "20261218",
+      "cat": "EXECUTIVE RECLI ROWS",
+      "price": "1100.00",
+      "status": "3"
+    },
+    "INNP|126223|20261218|PICTURE PERFECT": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "PICTURE PERFECT",
+      "price": "490.00",
+      "status": "3"
+    },
+    "INNP|126223|20261218|PRIME PLUS ROWS": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "470.00",
+      "status": "3"
+    },
+    "INNP|126223|20261218|PRIME ROWS": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "440.00",
+      "status": "3"
+    },
+    "INNP|126223|20261218|CLASSIC ROWS": {
+      "venue": "INOX Laserplex: CR2, Nariman Point",
+      "time": "10:15 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "420.00",
+      "status": "3"
+    },
+    "PMPK|12475|20261218|PRIME PLUS ROWS": {
+      "venue": "PVR: Milap, Kandivali (W)",
+      "time": "03:20 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS ROWS",
+      "price": "290.00",
+      "status": "3"
+    },
+    "PMPK|12475|20261218|EXTRA LEGROOM ROWS": {
+      "venue": "PVR: Milap, Kandivali (W)",
+      "time": "03:20 PM",
+      "date": "20261218",
+      "cat": "EXTRA LEGROOM ROWS",
+      "price": "290.00",
+      "status": "3"
+    },
+    "PMPK|12475|20261218|PRIME ROWS": {
+      "venue": "PVR: Milap, Kandivali (W)",
+      "time": "03:20 PM",
+      "date": "20261218",
+      "cat": "PRIME ROWS",
+      "price": "290.00",
+      "status": "3"
+    },
+    "PMPK|12475|20261218|CLASSIC ROWS": {
+      "venue": "PVR: Milap, Kandivali (W)",
+      "time": "03:20 PM",
+      "date": "20261218",
+      "cat": "CLASSIC ROWS",
+      "price": "270.00",
+      "status": "3"
+    },
+    "PLUS|17556|20261218|PRIME PLUS": {
+      "venue": "PVR: Lido, Juhu Mumbai",
+      "time": "09:25 AM",
+      "date": "20261218",
+      "cat": "PRIME PLUS",
+      "price": "220.00",
+      "status": "3"
+    },
+    "PLUS|17556|20261218|CLASSIC": {
+      "venue": "PVR: Lido, Juhu Mumbai",
+      "time": "09:25 AM",
+      "date": "20261218",
+      "cat": "CLASSIC",
+      "price": "200.00",
+      "status": "3"
+    },
+    "PLUS|17556|20261218|PRIME": {
+      "venue": "PVR: Lido, Juhu Mumbai",
+      "time": "09:25 AM",
+      "date": "20261218",
+      "cat": "PRIME",
+      "price": "200.00",
+      "status": "3"
+    },
+    "PLUS|17560|20261218|PRIME PLUS": {
+      "venue": "PVR: Lido, Juhu Mumbai",
+      "time": "10:45 PM",
+      "date": "20261218",
+      "cat": "PRIME PLUS",
+      "price": "410.00",
+      "status": "2"
+    },
+    "PLUS|17560|20261218|PRIME": {
+      "venue": "PVR: Lido, Juhu Mumbai",
+      "time": "10:45 PM",
+      "date": "20261218",
+      "cat": "PRIME",
+      "price": "390.00",
+      "status": "3"
+    },
+    "PLUS|17560|20261218|CLASSIC": {
+      "venue": "PVR: Lido, Juhu Mumbai",
+      "time": "10:45 PM",
+      "date": "20261218",
+      "cat": "CLASSIC",
+      "price": "390.00",
+      "status": "3"
+    },
+    "IRGT|48563|20261218|RECLINERS PRIME": {
+      "venue": "INOX: Insignia at R Mall, Thane",
+      "time": "01:10 PM",
+      "date": "20261218",
+      "cat": "RECLINERS PRIME",
+      "price": "650.00",
+      "status": "3"
+    },
+    "IRGT|48563|20261218|RECLINERS": {
+      "venue": "INOX: Insignia at R Mall, Thane",
+      "time": "01:10 PM",
+      "date": "20261218",
+      "cat": "RECLINERS",
+      "price": "600.00",
+      "status": "3"
+    },
+    "IRGT|48565|20261218|RECLINERS PRIME": {
+      "venue": "INOX: Insignia at R Mall, Thane",
+      "time": "07:45 PM",
+      "date": "20261218",
+      "cat": "RECLINERS PRIME",
+      "price": "800.00",
+      "status": "3"
+    },
+    "IRGT|48565|20261218|RECLINERS": {
+      "venue": "INOX: Insignia at R Mall, Thane",
+      "time": "07:45 PM",
+      "date": "20261218",
+      "cat": "RECLINERS",
+      "price": "700.00",
+      "status": "3"
+    },
+    "IRGT|48566|20261218|RECLINERS PRIME": {
+      "venue": "INOX: Insignia at R Mall, Thane",
+      "time": "10:55 PM",
+      "date": "20261218",
+      "cat": "RECLINERS PRIME",
+      "price": "800.00",
+      "status": "3"
+    },
+    "IRGT|48566|20261218|RECLINERS": {
+      "venue": "INOX: Insignia at R Mall, Thane",
+      "time": "10:55 PM",
+      "date": "20261218",
+      "cat": "RECLINERS",
+      "price": "700.00",
+      "status": "3"
+    },
+    "WAML|82283|20261218|ROYAL ROWS": {
+      "venue": "INOX: Insignia at Atria Mall, Worli",
+      "time": "10:05 AM",
+      "date": "20261218",
+      "cat": "ROYAL ROWS",
+      "price": "900.00",
+      "status": "3"
+    },
+    "WAML|82283|20261218|EXECUTIVE ROWS": {
+      "venue": "INOX: Insignia at Atria Mall, Worli",
+      "time": "10:05 AM",
+      "date": "20261218",
+      "cat": "EXECUTIVE ROWS",
+      "price": "850.00",
+      "status": "3"
+    },
+    "WAML|82284|20261218|ROYAL ROWS": {
+      "venue": "INOX: Insignia at Atria Mall, Worli",
+      "time": "01:15 PM",
+      "date": "20261218",
+      "cat": "ROYAL ROWS",
+      "price": "1600.00",
+      "status": "3"
+    },
+    "WAML|82284|20261218|EXECUTIVE ROWS": {
+      "venue": "INOX: Insignia at Atria Mall, Worli",
+      "time": "01:15 PM",
+      "date": "20261218",
+      "cat": "EXECUTIVE ROWS",
+      "price": "1550.00",
+      "status": "3"
+    },
+    "WAML|82286|20261218|ROYAL ROWS": {
+      "venue": "INOX: Insignia at Atria Mall, Worli",
+      "time": "07:35 PM",
+      "date": "20261218",
+      "cat": "ROYAL ROWS",
+      "price": "2400.00",
+      "status": "2"
+    },
+    "WAML|82286|20261218|EXECUTIVE ROWS": {
+      "venue": "INOX: Insignia at Atria Mall, Worli",
+      "time": "07:35 PM",
+      "date": "20261218",
+      "cat": "EXECUTIVE ROWS",
+      "price": "2300.00",
+      "status": "3"
+    },
+    "WAML|82287|20261218|ROYAL ROWS": {
+      "venue": "INOX: Insignia at Atria Mall, Worli",
+      "time": "10:45 PM",
+      "date": "20261218",
+      "cat": "ROYAL ROWS",
+      "price": "2350.00",
+      "status": "3"
+    },
+    "WAML|82287|20261218|EXECUTIVE ROWS": {
+      "venue": "INOX: Insignia at Atria Mall, Worli",
+      "time": "10:45 PM",
+      "date": "20261218",
+      "cat": "EXECUTIVE ROWS",
+      "price": "2300.00",
       "status": "3"
     }
   },
   "dates": {
-    "20261216": "BOOKABLE",
-    "20261217": "NOT_OPEN",
-    "20261218": "NOT_OPEN",
-    "20261219": "NOT_OPEN",
-    "20261220": "NOT_OPEN",
+    "20261218": "BOOKABLE",
+    "20261219": "AVAILABLE",
+    "20261220": "AVAILABLE",
     "20261221": "NOT_OPEN",
-    "20261222": "NOT_OPEN"
+    "20261222": "NOT_OPEN",
+    "20261223": "NOT_OPEN",
+    "20261224": "NOT_OPEN"
   }
 }
